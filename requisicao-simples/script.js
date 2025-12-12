@@ -7,7 +7,8 @@ fetch(urlAPI)
 
 })
 .then((data)=>{
-    console.log(data);
-}).catch((error)=>{
+        console.log(data.title);
+    })
+.catch((error)=>{
     console.log("Erro: ", error.message);
 });
